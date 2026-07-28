@@ -144,23 +144,7 @@ This project evaluates thresholds on the validation set and supports two strateg
 
 F1 optimization: choose the threshold that maximizes F1
 Cost optimization: choose the threshold that minimizes
-Expected Cost
-=
-(
-False Positives
-×
-C
-F
-P
-)
-+
-(
-False Negatives
-×
-C
-F
-N
-)
+Expected Cost = (False Positives × CFP) + (False Negatives × CFN)
 Expected Cost=(False Positives×Cfp)+(False Negatives×Cfn)
 ​	
 Example business assumptions:
@@ -219,13 +203,14 @@ threshold_metrics_<model>.csv: threshold-by-threshold validation metrics
 best_model.joblib: serialized best model
 Results
 
-Fill this section in after running the experiments.
+Will be filled in once completed: 
 
-Model	Threshold	Precision	Recall	F1	PR AUC	ROC AUC	Notes
-Logistic Regression (balanced)	TBD	TBD	TBD	TBD	TBD	TBD	Baseline
-XGBoost (weighted)	TBD	TBD	TBD	TBD	TBD	TBD	Main model
-XGBoost + SMOTE	TBD	TBD	TBD	TBD	TBD	TBD	Optional comparison
-Example interpretation
+Model	                         |Threshold|	|Precision|	|Recall|	|F1|	|PRAUC|	|ROCAUC|	| Notes   |
+Logistic Regression (balanced)	   TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Baseline
+XGBoost (weighted)	               TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Main model
+XGBoost + SMOTE	                   TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Optional comparison
+
+Example interpretation:
 
 A useful interpretation pattern for interviews:
 
