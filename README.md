@@ -136,6 +136,7 @@ true positives
 false positives
 true negatives
 false negatives
+
 5) Threshold selection
 
 The default classification threshold of 0.50 is usually not optimal in fraud detection.
@@ -206,9 +207,8 @@ Results
 Will be filled in once completed: 
 
 Model	                         |Threshold|	|Precision|	|Recall|	|F1|	|PRAUC|	|ROCAUC|	| Notes   |
-Logistic Regression (balanced)	   TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Baseline
-XGBoost (weighted)	               TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Main model
-XGBoost + SMOTE	                   TBD	        TBD	       TBD	   TBD	 TBD	    TBD	     Optional comparison
+Logistic Regression (balanced)	   0.98	      0.5449	   0.8586	  0.67	 0.7575	 0.9662	   Chosen under business-cost threholding
+XGBoost (weighted)	               0.36	      0.6364	   0.8485	  0.73	 0.8612	 0.9792	   Stronger overall predictive performance
 
 Example interpretation:
 
