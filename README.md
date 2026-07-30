@@ -241,13 +241,13 @@ That is often closer to how real fraud systems operate.
 
 What I learned
 
-This project reinforced several practical ML lessons:
+This project helped me understand that fraud detection is not just about building the most accurate model. The biggest lesson for me was that accuracy can be misleading when fraud cases are rare, so metrics like precision, recall, F1, and PR AUC matter much more. I also learned that threshold selection is a business decision, not just a technical default, because the cost of missing fraud is very different from the cost of incorrectly flagging a legitimate customer.
 
-Imbalanced classification requires different instincts than balanced benchmark problems.
-Accuracy can be misleading and should not drive decisions in rare-event detection.
-Thresholding is a business decision, not just a technical default.
-Baselines matter because they show whether model complexity is actually earning its keep.
-Fraud detection is as much operations design as model design.
+Another takeaway was that a stronger model on paper is not always the best model for the business. In my results, XGBoost performed better on several standard ML metrics, but logistic regression was selected under my cost assumptions because it missed slightly fewer fraud cases. That made the project feel much more realistic: the “best” model depends on what the business is trying to optimize.
+
+More broadly, this project showed me that fraud detection sits at the intersection of machine learning, risk, and operations. Building the classifier was only part of the work; the more important part was learning how to interpret the outputs, explain tradeoffs clearly, and connect technical choices to real-world consequences.
+
+
 Next steps
 
 If I were extending this project, I would prioritize:
